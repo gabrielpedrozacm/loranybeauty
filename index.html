@@ -417,12 +417,14 @@ html:not([data-lang]) :is([lang="en"],[lang="pt"],[lang="de"]){display:none!impo
 .institut{margin-top:72px;display:grid;gap:26px}
 .inst-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 24px}
 .inst-head p{font-family:var(--display);font-style:italic;font-size:1.25rem;color:var(--muted)}
-.inst-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:240px;gap:16px}
+.inst-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr 1.35fr;grid-auto-rows:250px;gap:16px}
 .inst-grid figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 36px -26px rgba(74,56,28,.5);min-width:0}
-.inst-grid .g-big{grid-column:span 2;grid-row:span 2}
+.inst-grid .g-big{grid-column:1;grid-row:1 / span 2}
+.inst-grid .g-tall{grid-column:4;grid-row:1 / span 2}
+.inst-grid .g-tall img{object-position:88% 80%}
 .inst-grid img{display:block;width:100%;height:100%;object-fit:cover;max-width:100%;background:var(--linen);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .inst-grid figure:hover img{transform:scale(1.03)}
-@media (max-width:760px){.inst-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw;gap:10px}.institut{margin-top:52px}}
+@media (max-width:760px){.inst-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw;gap:10px}.inst-grid .g-big,.inst-grid .g-tall{grid-column:1 / span 2;grid-row:auto / span 2}.institut{margin-top:52px}}
 @media (prefers-reduced-motion:reduce){.inst-grid img{transition:none}}
 .dur{font-size:.85em;color:var(--muted)}
 .pack-h{margin-top:14px;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
@@ -1076,6 +1078,7 @@ html:not([data-lang]) :is([lang="en"],[lang="pt"],[lang="de"]){display:none!impo
         <figure><img src="assets/trab3.jpg" alt="Massage du visage pendant un soin" width="1000" height="1048" loading="lazy"></figure>
         <figure><img src="assets/cabine1.jpg" alt="Cabine de soins de L'Or Any Beauty, avec miroir doré et appliques" width="900" height="1200" loading="lazy"></figure>
         <figure><img src="assets/cabine2.jpg" alt="Table de soins et lampe LED de l'institut" width="900" height="1200" loading="lazy"></figure>
+        <figure class="g-tall"><img src="assets/trab4.jpg" alt="Cliente détendue pendant un soin Hydrafacial" width="1000" height="1216" loading="lazy"></figure>
       </div>
     </div>
   </section>
