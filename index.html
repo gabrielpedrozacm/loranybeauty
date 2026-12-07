@@ -413,6 +413,14 @@ html:not([data-lang]) :is([lang="en"],[lang="pt"],[lang="de"]){display:none!impo
 [hidden]{display:none!important}
 @media (max-width:860px){.gift{gap:18px}.gift .copy{display:contents}.gift .gc-wrap{order:1;margin-block:18px 6px}.gift .builder{order:2}}
 .logo-wrap::after{display:none}
+/* L'institut */
+.institut{margin-top:72px;display:grid;gap:26px}
+.inst-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 24px}
+.inst-head p{font-family:var(--display);font-style:italic;font-size:1.25rem;color:var(--muted)}
+.inst-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.inst-grid figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 36px -26px rgba(74,56,28,.5)}
+.inst-grid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;max-width:100%;background:var(--linen)}
+@media (max-width:560px){.inst-grid{gap:10px}.institut{margin-top:52px}}
 .dur{font-size:.85em;color:var(--muted)}
 .pack-h{margin-top:14px;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .row .p s{font-size:.95rem;color:var(--muted);margin-right:8px;text-decoration-color:var(--gold)}
@@ -1049,6 +1057,19 @@ html:not([data-lang]) :is([lang="en"],[lang="pt"],[lang="de"]){display:none!impo
         <p lang="pt">O meu objetivo é proporcionar-lhe uma experiência agradável, num espaço onde se sinta ouvida, à vontade e compreendida. Cada tratamento é feito com atenção, tendo em conta as suas necessidades, os seus desejos e os resultados que procura.</p>
         <p lang="de">Mein Ziel ist es, Ihnen ein angenehmes Erlebnis zu bieten, in einem Rahmen, in dem Sie sich gehört, wohl und verstanden fühlen. Jede Behandlung erfolgt mit Sorgfalt und richtet sich nach Ihren Bedürfnissen, Wünschen und gewünschten Resultaten.</p>
         <p class="sign">Anastacia</p>
+      </div>
+    </div>
+    <div class="wrap institut">
+      <div class="inst-head">
+        <span class="eyebrow"><span lang="fr">L'institut</span><span lang="en">The studio</span><span lang="pt">O instituto</span><span lang="de">Das Studio</span></span>
+        <p lang="fr">Un cadre calme et lumineux, à deux pas de la gare Cornavin.</p>
+        <p lang="en">A calm, bright space, steps from Cornavin station.</p>
+        <p lang="pt">Um espaço calmo e luminoso, a dois passos da estação de Cornavin.</p>
+        <p lang="de">Ein ruhiger, heller Raum, wenige Schritte vom Bahnhof Cornavin.</p>
+      </div>
+      <div class="inst-grid">
+        <figure><img src="assets/cabine1.jpg" alt="Cabine de soins de L'Or Any Beauty, avec miroir doré et appliques" width="900" height="1200" loading="lazy"></figure>
+        <figure><img src="assets/cabine2.jpg" alt="Table de soins et lampe LED de l'institut" width="900" height="1200" loading="lazy"></figure>
       </div>
     </div>
   </section>
