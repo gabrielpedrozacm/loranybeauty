@@ -417,10 +417,13 @@ html:not([data-lang]) :is([lang="en"],[lang="pt"],[lang="de"]){display:none!impo
 .institut{margin-top:72px;display:grid;gap:26px}
 .inst-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 24px}
 .inst-head p{font-family:var(--display);font-style:italic;font-size:1.25rem;color:var(--muted)}
-.inst-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.inst-grid figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 36px -26px rgba(74,56,28,.5)}
-.inst-grid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;max-width:100%;background:var(--linen)}
-@media (max-width:560px){.inst-grid{gap:10px}.institut{margin-top:52px}}
+.inst-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:240px;gap:16px}
+.inst-grid figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 36px -26px rgba(74,56,28,.5);min-width:0}
+.inst-grid .g-big{grid-column:span 2;grid-row:span 2}
+.inst-grid img{display:block;width:100%;height:100%;object-fit:cover;max-width:100%;background:var(--linen);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.inst-grid figure:hover img{transform:scale(1.03)}
+@media (max-width:760px){.inst-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw;gap:10px}.institut{margin-top:52px}}
+@media (prefers-reduced-motion:reduce){.inst-grid img{transition:none}}
 .dur{font-size:.85em;color:var(--muted)}
 .pack-h{margin-top:14px;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .row .p s{font-size:.95rem;color:var(--muted);margin-right:8px;text-decoration-color:var(--gold)}
@@ -1068,6 +1071,9 @@ html:not([data-lang]) :is([lang="en"],[lang="pt"],[lang="de"]){display:none!impo
         <p lang="de">Ein ruhiger, heller Raum, wenige Schritte vom Bahnhof Cornavin.</p>
       </div>
       <div class="inst-grid">
+        <figure class="g-big"><img src="assets/trab1.jpg" alt="Anastacia réalise un soin du visage sous le logo L'Or Any Beauty" width="884" height="1280" loading="lazy"></figure>
+        <figure><img src="assets/trab2.jpg" alt="Séance Hydrafacial dans la cabine" width="1000" height="1100" loading="lazy"></figure>
+        <figure><img src="assets/trab3.jpg" alt="Massage du visage pendant un soin" width="1000" height="1048" loading="lazy"></figure>
         <figure><img src="assets/cabine1.jpg" alt="Cabine de soins de L'Or Any Beauty, avec miroir doré et appliques" width="900" height="1200" loading="lazy"></figure>
         <figure><img src="assets/cabine2.jpg" alt="Table de soins et lampe LED de l'institut" width="900" height="1200" loading="lazy"></figure>
       </div>
