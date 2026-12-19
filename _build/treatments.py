@@ -184,8 +184,6 @@ def esc(t):
 def home_links(s, l):
     """Links from the home page to the treatment pages: under each menu group and in the footer."""
     links = ' · '.join('<a href="%s">%s</a>' % (url(k, l), esc(T[k]['name'][l])) for k in ORDER)
-    for k in ORDER:
-        s = s.replace('{{TP:%s}}' % k, url(k, l))
     s = s.replace('<footer class="site">\n  <div class="wrap">',
                   '<footer class="site">\n  <div class="wrap">\n    <div class="tp-foot" role="navigation" aria-label="%s">%s</div>' % (UI['our'][l], links), 1)
     more = {'fr': 'En savoir plus', 'en': 'Learn more', 'pt': 'Saber mais', 'de': 'Mehr erfahren'}[l]

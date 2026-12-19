@@ -461,31 +461,6 @@ h1.hero-lead{font-weight:400;margin:0;text-wrap:wrap}
 .qr-svg{width:148px;height:148px;display:block;background:#fff;border-radius:8px;padding:6px;border:1px solid var(--line)}
 .gr-qr figcaption{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center}
 @media (max-width:700px){.greview{grid-template-columns:1fr;padding:24px}.gr-qr{display:none}}
-
-/* Hero 2 colonnes + cartes soins */
-.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;justify-items:stretch;text-align:center;gap:40px;padding-block:36px 64px}
-.hero-copy{display:grid;justify-items:center;gap:26px}
-.hero-media{position:relative;justify-self:center;width:min(440px,100%);padding:30px 0 40px 40px}
-.hero-word{position:absolute;right:-18px;top:-4px;text-shadow:0 0 1px rgba(255,255,255,.2);font-family:var(--display);font-style:italic;font-size:clamp(3.6rem,8vw,6.4rem);line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--gold);pointer-events:none;white-space:nowrap;z-index:3}
-.hm-main{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 6px 6px;box-shadow:0 30px 60px -30px rgba(74,56,28,.55);border:1px solid var(--gold-soft)}
-.hm-card{position:absolute;z-index:2;left:0;bottom:0;width:44%;background:var(--white);padding:8px 8px 10px;border-radius:6px;box-shadow:0 22px 40px -20px rgba(74,56,28,.5);transform:rotate(-5deg);display:grid;gap:8px}
-.hm-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:3px}
-.hm-rate{font-family:var(--display);font-size:1.15rem;color:var(--gold-deep);text-align:center}
-.hm-rate b{font-weight:500;font-size:1.35rem}.hm-rate i{display:block;font-style:normal;font-family:var(--body);font-size:.68rem;letter-spacing:.2em;color:var(--gold)}
-.hm-chip{position:absolute;z-index:2;right:-6px;top:38%;background:rgba(255,255,255,.94);border:1px solid var(--gold-soft);color:var(--gold-deep);border-radius:999px;padding:9px 16px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;box-shadow:0 12px 26px -16px rgba(74,56,28,.5)}
-.hero-media{animation:rise 1s .2s both}
-@media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero-media{width:min(360px,88%);padding:20px 0 34px 30px}}
-.fcards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
-.fcard{display:grid;grid-template-rows:auto 1fr;text-decoration:none;background:var(--ivory);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .35s,box-shadow .35s}
-.fcard:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(74,56,28,.55)}
-.fc-img{display:block;overflow:hidden}.fc-img img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
-.fcard:hover .fc-img img{transform:scale(1.04)}
-.fc-body{display:grid;gap:6px;padding:16px 16px 18px;align-content:start}
-.fc-name{font-family:var(--display);font-size:1.3rem;line-height:1.2;color:var(--gold-deep)}
-.fc-line{font-size:.84rem;color:var(--muted);line-height:1.45}
-.fc-price{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:4px}
-@media (max-width:1023px){.fcards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:640px){.fcards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1*var(--gutter-l)) calc(-1*var(--gutter-r));padding-inline:var(--gutter-l) var(--gutter-r);padding-bottom:6px;scrollbar-width:none}.fcard{flex:0 0 68%;scroll-snap-align:start}}
 .tp-more{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep);text-decoration:none;margin:-2px 0 6px;justify-self:start}.tp-more:hover{text-decoration:underline}footer.site .tp-foot{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 4px;font-size:.8rem}footer.site .tp-foot a{color:var(--gold-deep);text-decoration:none}footer.site .tp-foot a:hover{text-decoration:underline}</style>
 </head>
 <body>
@@ -536,8 +511,7 @@ h1.hero-lead{font-weight:400;margin:0;text-wrap:wrap}
 
 <main>
   <section class="hero" id="accueil" style="padding-block:0">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
+    <div class="wrap">
       <span class="logo-wrap"><img class="logo" id="logo" src="/assets/logo.webp" alt="L'Or Any Beauty" width="1280" height="942"></span>
       
       
@@ -552,29 +526,6 @@ h1.hero-lead{font-weight:400;margin:0;text-wrap:wrap}
         <span><span class="stars" aria-hidden="true">★★★★★</span><b>4,9</b> · <span lang="de">18 verifizierte Bewertungen</span></span>
         <span>Rue de Lyon 6, <span lang="de">Genf</span></span>
         <span lang="de">Wenige Schritte vom Bahnhof</span>
-      </div>
-      </div>
-      <div class="hero-media" aria-hidden="true">
-        <span class="hero-word">Skincare</span>
-        <img class="hm-main" src="/assets/hero-main.jpg" alt="" width="720" height="900" fetchpriority="high">
-        <div class="hm-card"><img src="/assets/hero-small.jpg" alt="" width="420" height="420" loading="lazy"><span class="hm-rate"><b>4,9</b>/5 <i>★★★★★</i></span></div>
-        <span class="hm-chip"><span lang="de">Offizielles Hydrafacial</span></span>
-      </div>
-    </div>
-  </section>
-
-  <section class="band-white featured">
-    <div class="wrap">
-      <div class="sec-head c">
-        <span class="eyebrow c"><span lang="de">Unsere Highlights</span></span>
-        <h2 lang="de">Skincare, Körper und Waxing in Genf</h2>
-      </div>
-      <div class="fcards">
-        <a class="fcard" href="/de/hydrafacial-genf/"><span class="fc-img"><img src="/assets/card-hydrafacial.jpg" alt="" width="640" height="800" loading="lazy"></span><span class="fc-body"><span class="fc-name"><span lang="de">Hydrafacial</span></span><span class="fc-line"><span lang="de">Tiefen-Skincare, sofortiges Strahlen</span></span><span class="fc-price"><span lang="de">ab</span> 190 CHF</span></span></a>
-        <a class="fcard" href="/de/gesichtsbehandlung-skincare-genf/"><span class="fc-img"><img src="/assets/card-skincare.jpg" alt="" width="640" height="800" loading="lazy"></span><span class="fc-body"><span class="fc-name"><span lang="de">Gesicht &amp; Skincare</span></span><span class="fc-line"><span lang="de">Behandlungen für Ihre Haut</span></span><span class="fc-price"><span lang="de">ab</span> 120 CHF</span></span></a>
-        <a class="fcard" href="/de/holztherapie-genf/"><span class="fc-img"><img src="/assets/card-maderotherapie.jpg" alt="" width="640" height="800" loading="lazy"></span><span class="fc-body"><span class="fc-name"><span lang="de">Holztherapie</span></span><span class="fc-line"><span lang="de">Cellulite, Straffheit, Silhouette</span></span><span class="fc-price"><span lang="de">ab</span> 75 CHF</span></span></a>
-        <a class="fcard" href="/de/lymphdrainage-genf/"><span class="fc-img"><img src="/assets/card-drainage.jpg" alt="" width="640" height="800" loading="lazy"></span><span class="fc-body"><span class="fc-name"><span lang="de">Lymphdrainage</span></span><span class="fc-line"><span lang="de">Leichte Beine, weniger Schwellungen</span></span><span class="fc-price"><span lang="de">ab</span> 70 CHF</span></span></a>
-        <a class="fcard" href="/de/waxing-genf/"><span class="fc-img"><img src="/assets/card-epilation.jpg" alt="" width="640" height="800" loading="lazy"></span><span class="fc-body"><span class="fc-name"><span lang="de">Waxing</span></span><span class="fc-line"><span lang="de">Warmwachs, Frauen und Männer</span></span><span class="fc-price"><span lang="de">ab</span> 10 CHF</span></span></a>
       </div>
     </div>
   </section>

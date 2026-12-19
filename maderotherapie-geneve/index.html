@@ -459,31 +459,6 @@ h1.hero-lead{font-weight:400;margin:0;text-wrap:wrap}
 .gr-qr figcaption{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center}
 @media (max-width:700px){.greview{grid-template-columns:1fr;padding:24px}.gr-qr{display:none}}
 
-/* Hero 2 colonnes + cartes soins */
-.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;justify-items:stretch;text-align:center;gap:40px;padding-block:36px 64px}
-.hero-copy{display:grid;justify-items:center;gap:26px}
-.hero-media{position:relative;justify-self:center;width:min(440px,100%);padding:30px 0 40px 40px}
-.hero-word{position:absolute;right:-18px;top:-4px;text-shadow:0 0 1px rgba(255,255,255,.2);font-family:var(--display);font-style:italic;font-size:clamp(3.6rem,8vw,6.4rem);line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--gold);pointer-events:none;white-space:nowrap;z-index:3}
-.hm-main{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 6px 6px;box-shadow:0 30px 60px -30px rgba(74,56,28,.55);border:1px solid var(--gold-soft)}
-.hm-card{position:absolute;z-index:2;left:0;bottom:0;width:44%;background:var(--white);padding:8px 8px 10px;border-radius:6px;box-shadow:0 22px 40px -20px rgba(74,56,28,.5);transform:rotate(-5deg);display:grid;gap:8px}
-.hm-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:3px}
-.hm-rate{font-family:var(--display);font-size:1.15rem;color:var(--gold-deep);text-align:center}
-.hm-rate b{font-weight:500;font-size:1.35rem}.hm-rate i{display:block;font-style:normal;font-family:var(--body);font-size:.68rem;letter-spacing:.2em;color:var(--gold)}
-.hm-chip{position:absolute;z-index:2;right:-6px;top:38%;background:rgba(255,255,255,.94);border:1px solid var(--gold-soft);color:var(--gold-deep);border-radius:999px;padding:9px 16px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;box-shadow:0 12px 26px -16px rgba(74,56,28,.5)}
-.hero-media{animation:rise 1s .2s both}
-@media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero-media{width:min(360px,88%);padding:20px 0 34px 30px}}
-.fcards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
-.fcard{display:grid;grid-template-rows:auto 1fr;text-decoration:none;background:var(--ivory);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .35s,box-shadow .35s}
-.fcard:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(74,56,28,.55)}
-.fc-img{display:block;overflow:hidden}.fc-img img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
-.fcard:hover .fc-img img{transform:scale(1.04)}
-.fc-body{display:grid;gap:6px;padding:16px 16px 18px;align-content:start}
-.fc-name{font-family:var(--display);font-size:1.3rem;line-height:1.2;color:var(--gold-deep)}
-.fc-line{font-size:.84rem;color:var(--muted);line-height:1.45}
-.fc-price{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:4px}
-@media (max-width:1023px){.fcards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:640px){.fcards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1*var(--gutter-l)) calc(-1*var(--gutter-r));padding-inline:var(--gutter-l) var(--gutter-r);padding-bottom:6px;scrollbar-width:none}.fcard{flex:0 0 68%;scroll-snap-align:start}}
-
 .tp-hero{background:var(--linen);border-bottom:1px solid var(--line);padding-block:0}
 .tp-hero .wrap{display:grid;justify-items:center;text-align:center;gap:20px;padding-block:44px 64px}
 .crumbs{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
