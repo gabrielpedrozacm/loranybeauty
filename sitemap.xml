@@ -1,2 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://loranybeauty.ch/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://loranybeauty.ch/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/"/>
+</url>
+<url><loc>https://loranybeauty.ch/en/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/"/>
+</url>
+<url><loc>https://loranybeauty.ch/pt/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/"/>
+</url>
+<url><loc>https://loranybeauty.ch/de/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/"/>
+</url>
+<url><loc>https://loranybeauty.ch/hydrafacial-geneve/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/hydrafacial-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/hydrafacial-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/hydrafacial-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/hydrafacial-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/hydrafacial-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/en/hydrafacial-geneva/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/hydrafacial-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/hydrafacial-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/hydrafacial-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/hydrafacial-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/hydrafacial-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/pt/hydrafacial-genebra/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/hydrafacial-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/hydrafacial-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/hydrafacial-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/hydrafacial-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/hydrafacial-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/de/hydrafacial-genf/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/hydrafacial-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/hydrafacial-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/hydrafacial-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/hydrafacial-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/hydrafacial-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/maderotherapie-geneve/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/maderotherapie-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/wood-therapy-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/maderoterapia-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/holztherapie-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/maderotherapie-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/en/wood-therapy-geneva/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/maderotherapie-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/wood-therapy-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/maderoterapia-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/holztherapie-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/maderotherapie-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/pt/maderoterapia-genebra/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/maderotherapie-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/wood-therapy-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/maderoterapia-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/holztherapie-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/maderotherapie-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/de/holztherapie-genf/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/maderotherapie-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/wood-therapy-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/maderoterapia-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/holztherapie-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/maderotherapie-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/drainage-lymphatique-geneve/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/drainage-lymphatique-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/lymphatic-drainage-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/drenagem-linfatica-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/lymphdrainage-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/drainage-lymphatique-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/en/lymphatic-drainage-geneva/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/drainage-lymphatique-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/lymphatic-drainage-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/drenagem-linfatica-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/lymphdrainage-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/drainage-lymphatique-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/pt/drenagem-linfatica-genebra/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/drainage-lymphatique-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/lymphatic-drainage-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/drenagem-linfatica-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/lymphdrainage-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/drainage-lymphatique-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/de/lymphdrainage-genf/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/drainage-lymphatique-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/lymphatic-drainage-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/drenagem-linfatica-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/lymphdrainage-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/drainage-lymphatique-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/epilation-cire-geneve/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/epilation-cire-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/waxing-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/depilacao-cera-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/waxing-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/epilation-cire-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/en/waxing-geneva/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/epilation-cire-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/waxing-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/depilacao-cera-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/waxing-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/epilation-cire-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/pt/depilacao-cera-genebra/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/epilation-cire-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/waxing-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/depilacao-cera-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/waxing-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/epilation-cire-geneve/"/>
+</url>
+<url><loc>https://loranybeauty.ch/de/waxing-genf/</loc>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://loranybeauty.ch/epilation-cire-geneve/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://loranybeauty.ch/en/waxing-geneva/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://loranybeauty.ch/pt/depilacao-cera-genebra/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://loranybeauty.ch/de/waxing-genf/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://loranybeauty.ch/epilation-cire-geneve/"/>
+</url>
+</urlset>
