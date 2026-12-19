@@ -645,10 +645,10 @@ html:not([data-lang]) :is([lang="en"],[lang="pt"],[lang="de"]){display:none!impo
         <h2 lang="en">Results you can see straight away</h2>
         <h2 lang="pt">Resultados visíveis logo à saída</h2>
         <h2 lang="de">Sichtbare Resultate ab der ersten Sitzung</h2>
-        <p lang="fr">Photos de clientes prises juste avant et juste après leur Hydrafacial à l'institut.</p>
-        <p lang="en">Clients photographed just before and just after their Hydrafacial at the studio.</p>
-        <p lang="pt">Clientes fotografadas logo antes e logo depois do Hydrafacial no instituto.</p>
-        <p lang="de">Kundinnen, fotografiert direkt vor und direkt nach ihrem Hydrafacial im Studio.</p>
+        <p lang="fr">Photos de clientes prises avant et après leurs soins à l'institut : Hydrafacial et madérothérapie.</p>
+        <p lang="en">Clients photographed before and after their treatments at the studio: Hydrafacial and wood therapy.</p>
+        <p lang="pt">Clientes fotografadas antes e depois dos tratamentos no instituto: Hydrafacial e maderoterapia.</p>
+        <p lang="de">Kundinnen, fotografiert vor und nach ihren Behandlungen im Studio: Hydrafacial und Holztherapie.</p>
       </div>
       <div class="ba-scroll" tabindex="0" aria-label="Avant / Après · Before / After">
         <figure class="ba">
@@ -717,10 +717,21 @@ html:not([data-lang]) :is([lang="en"],[lang="pt"],[lang="de"]){display:none!impo
           </div>
           <figcaption>Hydrafacial</figcaption>
         </figure>
+        <figure class="ba">
+          <div class="flip" data-state="before">
+            <img class="f-img f-before" src="assets/ba7a.jpg" alt="Madérothérapie Genève, cellulite avant le soin" width="600" height="440" loading="lazy" draggable="false">
+            <img class="f-img f-after" src="assets/ba7b.jpg" alt="Madérothérapie Genève, réduction de la cellulite après le soin" width="600" height="440" loading="lazy" draggable="false">
+            <div class="seg" role="group" aria-label="Avant / Après">
+              <button type="button" data-v="before" aria-pressed="true"><span lang="fr">Avant</span><span lang="en">Before</span><span lang="pt">Antes</span><span lang="de">Vorher</span></button>
+              <button type="button" data-v="after" aria-pressed="false"><span lang="fr">Après</span><span lang="en">After</span><span lang="pt">Depois</span><span lang="de">Nachher</span></button>
+            </div>
+          </div>
+          <figcaption><span lang="fr">Madérothérapie · cellulite</span><span lang="en">Wood therapy · cellulite</span><span lang="pt">Maderoterapia · celulite</span><span lang="de">Holztherapie · Cellulite</span></figcaption>
+        </figure>
       </div>
       <div class="ba-nav">
         <button type="button" class="ba-arrow" id="baPrev" aria-label="Précédent / Previous">‹</button>
-        <span id="baCount">1 / 6</span>
+        <span id="baCount">1 / 7</span>
         <button type="button" class="ba-arrow" id="baNext" aria-label="Suivant / Next">›</button>
       </div>
       <p class="care-note" lang="fr">Les résultats varient selon chaque peau.</p>
