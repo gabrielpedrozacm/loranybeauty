@@ -160,6 +160,8 @@ T = {
  },
 }
 ORDER = ['hydrafacial', 'maderotherapie', 'drainage', 'epilation']
+import skincare
+skincare.apply(T, ORDER)
 
 
 def url(key, l):
@@ -194,6 +196,10 @@ def home_links(s, l):
         assert i > 0, mark
         j = s.find('</h3>', i) + 5
         s = s[:j] + '\n          <a class="tp-more" href="%s">%s →</a>' % (url(k, l), more) + s[j:]
+    i = s.find('<div class="panel" role="tabpanel" id="p-visage"')
+    i = s.find('<div class="group">', s.find('<div class="group">', i) + 1)
+    j = s.find('</h3>', i) + 5
+    s = s[:j] + '\n          <a class="tp-more" href="%s">%s →</a>' % (url('skincare', l), more) + s[j:]
     # drainage group inside the body panel
     i = s.find('<div class="panel" role="tabpanel" id="p-corps"')
     i = s.find('<div class="group">', s.find('<div class="group">', i) + 1)
@@ -249,6 +255,14 @@ EXTRA_CSS = """
 footer.site .tp-foot{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 4px;font-size:.8rem}
 footer.site .tp-foot a{color:var(--gold-deep);text-decoration:none}
 .care [hidden]{display:block!important}
+.tp-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;counter-reset:s}
+.tp-steps li{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:30px 26px;display:grid;gap:12px;align-content:start}
+.tp-n{width:38px;height:38px;border-radius:50%;border:1px solid var(--gold-soft);display:grid;place-items:center;font-family:var(--display);font-size:1.2rem;color:var(--gold-deep)}
+.tp-steps h3,.tp-card h3{font-size:1.35rem}
+.tp-steps p,.tp-card p{color:var(--muted);line-height:1.6}
+.tp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.tp-card{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:30px 26px;display:grid;gap:10px;align-content:start}
+.tp-price{font-family:var(--display);font-size:1.2rem;color:var(--gold-deep)}
 @media (max-width:760px){.tp-about{grid-template-columns:1fr;gap:28px}}
 """
 
@@ -320,6 +334,30 @@ def build_page(key, l, parts):
       <p class="care-note">%s</p>
     </div>
   </section>''' % (UI['results'][l], UI['results_h'][l], pairs, UI['vary'][l])
+    steps_html = ''
+    if t.get('steps'):
+        items = ''.join('<li><span class="tp-n">%d</span><h3>%s</h3><p>%s</p></li>' % (i + 1, esc(a), esc(b)) for i, (a, b) in enumerate(t['steps'][l]))
+        steps_html = '''
+  <section class="band-cream">
+    <div class="wrap">
+      <div class="sec-head c"><span class="eyebrow c">%s</span><h2>%s</h2></div>
+      <ol class="tp-steps">%s</ol>
+    </div>
+  </section>''' % (t['steps_eyebrow'][l], esc(t['steps_h'][l]), items)
+    if t.get('choose'):
+        cards = ''
+        for nm, pr, d, link in t['choose'][l]:
+            more = ('<a class="tp-more" href="%s">%s →</a>' % (url(link, l), {'fr': 'Découvrir', 'en': 'Discover', 'pt': 'Descobrir', 'de': 'Entdecken'}[l])) if link else ''
+            cards += '<div class="tp-card"><h3>%s</h3><span class="tp-price">%s</span><p>%s</p>%s</div>' % (esc(nm), esc(pr), esc(d), more)
+        steps_html += '''
+  <section class="band-cream">
+    <div class="wrap">
+      <div class="sec-head c"><span class="eyebrow c">%s</span><h2>%s</h2></div>
+      <div class="tp-cards">%s</div>
+    </div>
+  </section>''' % (t['eyebrow'][l], esc(t['choose_h'][l]), cards)
+    if steps_html and ba_html:
+        ba_html = ba_html.replace('<section class="band-cream" id="resultats">', '<section class="band-white" id="resultats">')
     others = ''.join('<a href="%s">%s</a>' % (url(k, l), esc(T[k]['name'][l])) for k in ORDER if k != key)
     others += '<a href="%s#soins">%s</a>' % (home, UI['all'][l])
     foot_links = ' · '.join('<a href="%s">%s</a>' % (url(k, l), esc(T[k]['name'][l])) for k in ORDER)
@@ -388,6 +426,7 @@ def build_page(key, l, parts):
       <div><span class="eyebrow">%(why)s</span><ul class="tp-benefits">%(benefits)s</ul></div>
     </div>
   </section>
+%(steps)s
 %(ba)s
   <section class="band-white" id="tarifs">
     <div class="wrap">
@@ -448,7 +487,7 @@ def build_page(key, l, parts):
         eyebrow=esc(t['eyebrow'][l]), h1=esc(t['h1'][l]), lead=esc(t['lead'][l]), book=BOOK, book_t=UI['book'][l],
         see_prices=UI['see_prices'][l], reviews_n=UI['reviews_n'][l], city=UI['city'][l], near=UI['near'][l],
         about_h=esc(t['about_h'][l]), about=''.join('<p>%s</p>' % esc(p) for p in t['about'][l]), why=UI['why'][l],
-        benefits=''.join('<li>%s</li>' % esc(b) for b in t['benefits'][l]), ba=ba_html, prices_t=UI['prices'][l],
+        benefits=''.join('<li>%s</li>' % esc(b) for b in t['benefits'][l]), ba=ba_html, steps=steps_html, prices_t=UI['prices'][l],
         prices='\n'.join(price_html), prices_note=UI['prices_note'][l], reviews=rev_html, care_t=esc(UI['care'][l]),
         care_h=esc(UI['care_h'][l]), care=care_html, faq_t=UI['faq'][l], faq=faq_html, visit_t=esc(UI['visit'][l]),
         hours=UI['hours'][l], other_t=UI['other'][l], others=others, our_t=UI['our'][l], foot_links=foot_links,

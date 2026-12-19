@@ -11,10 +11,10 @@ SRC = os.path.join(ROOT, '_build', 'index.multi.html')
 HOME = {'fr': '/', 'en': '/en/', 'pt': '/pt/', 'de': '/de/'}
 LOCALE = {'fr': 'fr_CH', 'en': 'en_GB', 'pt': 'pt_PT', 'de': 'de_CH'}
 DESC = {
-    'fr': "L'Or Any Beauty (Lorany Beauty), institut de beauté à Genève : Hydrafacial, soins du visage, madérothérapie, drainage lymphatique et épilation à la cire chaude. Rue de Lyon 6, à deux pas de la gare Cornavin.",
-    'en': "L'Or Any Beauty (Lorany Beauty), beauty studio in Geneva: Hydrafacial, facials, wood therapy, lymphatic drainage, massage and hot wax hair removal. Rue de Lyon 6, steps from Cornavin station.",
-    'pt': "L'Or Any Beauty (Lorany Beauty), instituto de beleza em Genebra: Hydrafacial, tratamentos de rosto, maderoterapia, drenagem linfática, massagens e depilação com cera quente. Rue de Lyon 6, a dois passos da estação Cornavin.",
-    'de': "L'Or Any Beauty (Lorany Beauty), Kosmetikstudio in Genf: Hydrafacial, Gesichtsbehandlungen, Holztherapie, Lymphdrainage, Massagen und Haarentfernung mit Warmwachs. Rue de Lyon 6, wenige Schritte vom Bahnhof Cornavin.",
+    'fr': "L'Or Any Beauty (Lorany Beauty), institut de beauté à Genève : Hydrafacial, skincare et nettoyage de peau en profondeur, soins du visage, madérothérapie, drainage lymphatique et épilation à la cire chaude. Rue de Lyon 6, à deux pas de la gare Cornavin.",
+    'en': "L'Or Any Beauty (Lorany Beauty), beauty studio in Geneva: Hydrafacial, skincare and deep skin cleansing, facials, wood therapy, lymphatic drainage, massage and hot wax hair removal. Rue de Lyon 6, steps from Cornavin station.",
+    'pt': "L'Or Any Beauty (Lorany Beauty), instituto de beleza em Genebra: Hydrafacial, skincare e limpeza de pele em profundidade, tratamentos de rosto, maderoterapia, drenagem linfática, massagens e depilação com cera quente. Rue de Lyon 6, a dois passos da estação Cornavin.",
+    'de': "L'Or Any Beauty (Lorany Beauty), Kosmetikstudio in Genf: Hydrafacial, Skincare und Tiefenreinigung der Haut, Gesichtsbehandlungen, Holztherapie, Lymphdrainage, Massagen und Haarentfernung mit Warmwachs. Rue de Lyon 6, wenige Schritte vom Bahnhof Cornavin.",
 }
 
 
