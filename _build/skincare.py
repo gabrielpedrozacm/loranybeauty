@@ -39,6 +39,18 @@ def apply(T, ORDER):
         'pt': ["Limpeza de pele em profundidade, poros desobstruídos", "Hidratação intensa, traços suavizados", "Luminosidade visível logo na primeira sessão", "Sem tempo de recuperação: maquilhagem de preferência no dia seguinte"],
         'de': ["Tiefenreinigung der Haut, befreite Poren", "Intensive Feuchtigkeit, gemilderte Fältchen", "Sichtbares Strahlen ab der ersten Sitzung", "Keine Ausfallzeit: Make-up idealerweise erst am nächsten Tag"]}
 
+    h['gallery_eyebrow'] = {'fr': 'La technologie', 'en': 'The technology', 'pt': 'A tecnologia', 'de': 'Die Technologie'}
+    h['gallery_h'] = {'fr': 'Hydrafacial officiel à Genève', 'en': 'Official Hydrafacial in Geneva', 'pt': 'Hydrafacial oficial em Genebra', 'de': 'Offizielles Hydrafacial in Genf'}
+    h['gallery'] = [
+        ('hf-tip.jpg', {'fr': "L'embout Hydrafacial nettoie et hydrate la peau en même temps.", 'en': 'The Hydrafacial tip cleanses and hydrates the skin at the same time.', 'pt': 'A ponteira Hydrafacial limpa e hidrata a pele ao mesmo tempo.', 'de': 'Der Hydrafacial-Aufsatz reinigt die Haut und spendet gleichzeitig Feuchtigkeit.'},
+         {'fr': 'Soin Hydrafacial à Genève, embout sur la joue', 'en': 'Hydrafacial treatment in Geneva, tip on the cheek', 'pt': 'Tratamento Hydrafacial em Genebra, ponteira na face', 'de': 'Hydrafacial-Behandlung in Genf, Aufsatz auf der Wange'}),
+        ('hf-machine.jpg', {'fr': 'La technologie Hydrafacial officielle.', 'en': 'Official Hydrafacial technology.', 'pt': 'A tecnologia Hydrafacial oficial.', 'de': 'Die offizielle Hydrafacial-Technologie.'},
+         {'fr': 'Machine Hydrafacial officielle', 'en': 'Official Hydrafacial machine', 'pt': 'Máquina Hydrafacial oficial', 'de': 'Offizielles Hydrafacial-Gerät'}),
+        ('hf-serums.jpg', {'fr': 'Des solutions professionnelles Hydrafacial, infusées dans la peau.', 'en': 'Professional Hydrafacial solutions, infused into the skin.', 'pt': 'Soluções profissionais Hydrafacial, aplicadas na pele.', 'de': 'Professionelle Hydrafacial-Lösungen, in die Haut eingeschleust.'},
+         {'fr': 'Sérums professionnels Hydrafacial', 'en': 'Professional Hydrafacial serums', 'pt': 'Séruns profissionais Hydrafacial', 'de': 'Professionelle Hydrafacial-Seren'}),
+    ]
+    h['og'] = 'hf-tip.jpg'
+
     T['skincare'] = {
         'slug': {'fr': 'soin-visage-skincare-geneve', 'en': 'facial-skincare-geneva', 'pt': 'tratamento-rosto-skincare-genebra', 'de': 'gesichtsbehandlung-skincare-genf'},
         'name': {'fr': 'Soin du visage & skincare', 'en': 'Facials & skincare', 'pt': 'Tratamentos de rosto & skincare', 'de': 'Gesichtsbehandlung & Skincare'},

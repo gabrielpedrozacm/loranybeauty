@@ -260,6 +260,11 @@ footer.site .tp-foot a{color:var(--gold-deep);text-decoration:none}
 .tp-n{width:38px;height:38px;border-radius:50%;border:1px solid var(--gold-soft);display:grid;place-items:center;font-family:var(--display);font-size:1.2rem;color:var(--gold-deep)}
 .tp-steps h3,.tp-card h3{font-size:1.35rem}
 .tp-steps p,.tp-card p{color:var(--muted);line-height:1.6}
+.tp-gals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tp-gal{margin:0;display:grid;gap:12px}
+.tp-gal img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.tp-gal figcaption{font-size:.88rem;color:var(--muted);line-height:1.5;text-align:center}
+@media (max-width:760px){.tp-gals{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:6px;scrollbar-width:none}.tp-gal{flex:0 0 78%;scroll-snap-align:start}}
 .tp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
 .tp-card{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:30px 26px;display:grid;gap:10px;align-content:start}
 .tp-price{font-family:var(--display);font-size:1.2rem;color:var(--gold-deep)}
@@ -356,7 +361,16 @@ def build_page(key, l, parts):
       <div class="tp-cards">%s</div>
     </div>
   </section>''' % (t['eyebrow'][l], esc(t['choose_h'][l]), cards)
-    if steps_html and ba_html:
+    if t.get('gallery'):
+        figs = ''.join('<figure class="tp-gal"><img src="/assets/%s" alt="%s" width="800" height="1000" loading="lazy"><figcaption>%s</figcaption></figure>' % (f, esc(alt[l]), esc(cap[l])) for f, cap, alt in t['gallery'])
+        steps_html += '''
+  <section class="band-white">
+    <div class="wrap">
+      <div class="sec-head c"><span class="eyebrow c">%s</span><h2>%s</h2></div>
+      <div class="tp-gals">%s</div>
+    </div>
+  </section>''' % (t['gallery_eyebrow'][l], esc(t['gallery_h'][l]), figs)
+    if steps_html and ba_html and not t.get('gallery'):
         ba_html = ba_html.replace('<section class="band-cream" id="resultats">', '<section class="band-white" id="resultats">')
     others = ''.join('<a href="%s">%s</a>' % (url(k, l), esc(T[k]['name'][l])) for k in ORDER if k != key)
     others += '<a href="%s#soins">%s</a>' % (home, UI['all'][l])
@@ -375,7 +389,7 @@ def build_page(key, l, parts):
     title = "L'Or Any Beauty · %s" % t['h1'][l]
     desc = t['lead'][l] + {'fr': ' Rue de Lyon 6, Genève.', 'en': ' Rue de Lyon 6, Geneva.', 'pt': ' Rue de Lyon 6, Genebra.', 'de': ' Rue de Lyon 6, Genf.'}[l]
     LOC = {'fr': 'fr_CH', 'en': 'en_GB', 'pt': 'pt_PT', 'de': 'de_CH'}[l]
-    og_img = SITE + ('/assets/%s.jpg' % t['ba'][0][1] if t['ba'] else '/assets/og.jpg')
+    og_img = SITE + ('/assets/' + t['og'] if t.get('og') else ('/assets/%s.jpg' % t['ba'][0][1] if t['ba'] else '/assets/og.jpg'))
     html = '''<!doctype html>
 <html lang="%(l)s" data-lang="%(l)s">
 <head>
